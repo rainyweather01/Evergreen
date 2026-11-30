@@ -31,7 +31,7 @@ Synchronization checks for changes every 15 seconds while the app is open and si
 
 ## Privacy and data protection
 
-Review and remove personalized starter data from the source before publishing publicly. Never commit personal backups, credentials or private records. Local browser data is not automatically shared between devices. The private note vault uses browser AES-GCM encryption with PBKDF2; ordinary workspace data and exported backups are not end-to-end encrypted. Keep backups secure and verify database access controls with separate test accounts before storing sensitive information.
+This public edition starts with an empty roadmap, calendar, and financial records. Import private backups only through the running app, never through the repository. Never commit personal backups, credentials or private records. Local browser data is not automatically shared between devices. The private note vault uses browser AES-GCM encryption with PBKDF2; ordinary workspace data and exported backups are not end-to-end encrypted. Keep backups secure and verify database access controls with separate test accounts before storing sensitive information.
 
 ## Project status
 
