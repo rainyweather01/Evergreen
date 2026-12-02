@@ -1,46 +1,29 @@
-# 🌿 Evergreen
+# Evergreen 6.0 — Master Edition
+Cumulative release based on 5.5. Earlier feature code is retained; no separate patches are required.
 
-*Rooted in purpose. Growing with patience.*
+## Existing GitHub Pages installation
+1. Export the workspace and separate Sanctuary backups. Keep these private.
+2. Extract this ZIP. Replace index.html and sw.js in your existing repository. The other deployment assets are included for a fresh installation.
+3. Commit, wait for Pages to deploy, then hard refresh. Do not clear site data. Existing Supabase configuration should not need changes.
 
-Evergreen is a customizable personal planning and goal-management web app with a compact botanical interface, sage and forest-green themes, and responsive layouts for desktop and mobile.
+## Included release history
+4.0 Sanctuary trackers, notebooks, learning pathways and quiet room; 4.1 navigation and emoticons; 4.2 vocabulary and affirmations; 4.3 companion, memory jars, time capsules and evening recap; 4.4 daily progress cards and weekly grid; 4.5 labels and priorities; 5.0 alternative daily/weekly views and planner tools; 5.1 recurrence; 5.2 Deep Matcha and homepage logo navigation; 5.3 layout selection; 5.4 simultaneous calendar dashboard; 5.5 Matcha Workspace.
 
-## Features
+## Limitations
+This is a consolidation, not a new feature implementation. JavaScript syntax and ZIP integrity checks do not establish browser functionality. Live browser and cloud integration tests have not been completed. Recurring drag-and-drop, direct event resizing, activity timers, custom activity icons and saved custom palette collections are not implemented. Sanctuary data is local and unencrypted. Backups may contain sensitive data. Never upload private backups or secret/service-role keys to a public repository.
 
-- Daily, weekly and monthly calendars with time-blocked routines, editable activities and desktop drag-and-drop scheduling.
-- Master roadmaps, monthly objectives, milestones and progress tracking.
-- Task management, custom pages, modular content blocks and editable database templates.
-- English and Spanish vocabulary practice with spaced review and browser pronunciation.
-- Wellness habits, guided journaling, affirmations and focus timers.
-- Financial, educational, career and everyday-life trackers.
-- Custom themes, navigation preferences, archive, recently deleted items, undo and redo.
-- Local saving, JSON backups, calendar export and optional authenticated cloud synchronization.
+6.1: local date banner, midnight rollover, current day highlight, workspace navigation.
 
-## Getting started
+## 6.2
+Preserves window and nested scroll offsets during same-page redraws. Browser testing pending.
 
-Open `index.html` in a supported browser. For hosted use, deploy the website files to an HTTPS static host such as GitHub Pages. Keep `index.html`, `icon.svg`, `manifest.json` and `sw.js` at the site root. On iPhone, open the hosted site in Safari and choose Share → Add to Home Screen.
+6.3: Clean calendar default, detailed toggle, month activity counts and color dots, compact daily and weekly styling, completed and routine visibility toggles. No live browser testing.
 
-## Optional cloud setup
+6.4: White circle overview for daily and weekly calendars; expanded views retain detailed layouts.
 
-1. Create a Supabase project and run `cloud.sql` once on a new database.
-2. Enable email authentication and configure the hosted site URL and allowed redirects.
-3. In Evergreen settings, enter the project URL and publishable or legacy anon key. Never enter a service-role key, secret key or database password.
-4. Create an account, confirm your email and sign in.
-5. Export a local backup, choose the initial upload or download direction, and enable automatic sync.
+7.0: Bloom lists, daily modes (advisory), priorities, capture, list search, dated list ICS export, cover studio. Other proposed features remain pending. No live browser test.
 
-Synchronization checks for changes every 15 seconds while the app is open and signed in. Conflicting edits pause synchronization; automatic merging and background synchronization are not included. See `README.txt` for upgrade details.
+7.1 Master: verified 6.4 circle calendar code is retained in 7.0. No new behavior beyond consolidation. Import the separate private snapshot only in the app.
 
-## Privacy and data protection
-
-This public edition starts with an empty roadmap, calendar, and financial records. Import private backups only through the running app, never through the repository. Never commit personal backups, credentials or private records. Local browser data is not automatically shared between devices. The private note vault uses browser AES-GCM encryption with PBKDF2; ordinary workspace data and exported backups are not end-to-end encrypted. Keep backups secure and verify database access controls with separate test accounts before storing sensitive information.
-
-## Project status
-
-Evergreen 2.0 is an early working release. Mobile activity editing is supported, but drag-and-drop is designed for desktop. Educational databases are editable templates, not verified admissions records. Browser reminders require permission and an open app; background push delivery requires additional infrastructure. Live cloud integration and physical iPhone testing remain to be completed.
-
-## Technology
-
-HTML, CSS, JavaScript, browser storage, service worker, Web App Manifest and optional Supabase authentication and database storage.
-
----
-
-*Make room for what matters.*
+## 7.2
+Preconfigured public Supabase connection; removed URL and key inputs from account screen. Existing authentication and manual cloud backup behavior retained. No live authentication test performed.
